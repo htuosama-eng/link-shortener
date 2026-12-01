@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مختصر الروابط</string>
+    <string name="subtitle">اختصر أي رابط بضغطة واحدة — مجاناً</string>
+    <string name="url_hint">الصق الرابط الطويل هنا…\nمثال: https://example.com/very/long/link</string>
+    <string name="paste">📋 لصق</string>
+    <string name="alias_label">اسم مخصص للرابط المختصر (اختياري)</string>
+    <string name="alias_hint">مثال: nabd-live</string>
+    <string name="alias_note">سيصبح رابطك: is.gd/الاسم الذي تختاره</string>
+    <string name="shorten">✂️ اختصر الرابط</string>
+    <string name="shortening">جارٍ اختصار الرابط…</string>
+    <string name="result_title">✅ الرابط المختصر</string>
+    <string name="copy">📋 نسخ</string>
+    <string name="share">↗ مشاركة</string>
+    <string name="open">🌐 فتح</string>
+    <string name="copied">تم النسخ ✓</string>
+    <string name="history_title">📋 سجل الروابط</string>
+    <string name="clear_all">مسح الكل</string>
+    <string name="history_empty">لا توجد روابط مختصرة بعد — اختصر أول رابط وسيظهر هنا</string>
+    <string name="history_cleared">تم مسح السجل</string>
+    <string name="deleted">تم الحذف</string>
+    <string name="err_empty_url">الصق رابطاً أولاً</string>
+    <string name="err_bad_url">الرابط غير صحيح — تأكد منه وحاول مجدداً</string>
+    <string name="err_alias">الاسم المخصص يقبل حروفاً وأرقاماً و - و _ فقط</string>
+    <string name="err_alias_taken">هذا الاسم مستخدم من قبل — اختر اسماً آخر</string>
+    <string name="err_no_net">تعذّر الاتصال — تحقق من الإنترنت وحاول مجدداً</string>
+    <string name="err_generic">حدث خطأ — حاول مجدداً</string>
+    <string name="clipboard_empty">الحافظة فارغة</string>
+    <string name="share_title">مشاركة الرابط المختصر</string>
+    <string name="err_duplicate">⚠️ هذا الرابط مختصر من قبل ومحفوظ — هذا هو رابطه المختصر</string>
+    <string name="links_permanent">🔒 الروابط المختصرة دائمة ولا تنتهي صلاحيتها أبداً — وتبقى محفوظة في سجلك على الهاتف</string>
+    <string name="long_url_label">الرابط الطويل</string>
+    <string name="delete">🗑 حذف</string>
+</resources>
