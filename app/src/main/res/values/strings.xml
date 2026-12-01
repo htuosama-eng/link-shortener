@@ -5,7 +5,7 @@
     <string name="url_hint">الصق الرابط الطويل هنا…\nمثال: https://example.com/very/long/link</string>
     <string name="paste">📋 لصق</string>
     <string name="alias_label">اسم مخصص للرابط المختصر (اختياري)</string>
-    <string name="alias_hint">مثال: nabd-live</string>
+    <string name="alias_hint">مثال: nabdlive</string>
     <string name="alias_note">سيصبح رابطك: is.gd/الاسم الذي تختاره</string>
     <string name="shorten">✂️ اختصر الرابط</string>
     <string name="shortening">جارٍ اختصار الرابط…</string>
@@ -21,8 +21,9 @@
     <string name="deleted">تم الحذف</string>
     <string name="err_empty_url">الصق رابطاً أولاً</string>
     <string name="err_bad_url">الرابط غير صحيح — تأكد منه وحاول مجدداً</string>
-    <string name="err_alias">الاسم المخصص يقبل حروفاً وأرقاماً و - و _ فقط</string>
+    <string name="err_alias">الاسم المخصص يقبل حروفاً إنجليزية وأرقاماً و _ فقط، ومن 5 أحرف فأكثر</string>
     <string name="err_alias_taken">هذا الاسم مستخدم من قبل — اختر اسماً آخر</string>
+    <string name="err_alias_short">الاسم المخصص قصير — لازم 5 أحرف على الأقل</string>
     <string name="err_no_net">تعذّر الاتصال — تحقق من الإنترنت وحاول مجدداً</string>
     <string name="err_generic">حدث خطأ — حاول مجدداً</string>
     <string name="clipboard_empty">الحافظة فارغة</string>

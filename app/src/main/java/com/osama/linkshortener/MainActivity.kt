@@ -71,7 +71,7 @@ class MainActivity : AppCompatActivity() {
             return
         }
         val alias = etAlias.text.toString().trim()
-        if (alias.isNotEmpty() && !alias.matches(Regex("[A-Za-z0-9_-]{1,30}"))) {
+        if (alias.isNotEmpty() && !alias.matches(Regex("[A-Za-z0-9_]{5,30}"))) {
             tvStatus.text = getString(R.string.err_alias)
             return
         }
@@ -131,8 +131,10 @@ class MainActivity : AppCompatActivity() {
                 } else {
                     tvStatus.text = when {
                         error == null -> getString(R.string.err_no_net)
-                        error.contains("already in use", ignoreCase = true) -> getString(R.string.err_alias_taken)
-                        error.startsWith("Error:") -> getString(R.string.err_bad_url)
+                        error.contains("already exists", ignoreCase = true) -> getString(R.string.err_alias_taken)
+                        error.contains("at least 5 characters", ignoreCase = true) -> getString(R.string.err_alias_short)
+                        error.contains("only contain", ignoreCase = true) -> getString(R.string.err_alias)
+                        error.contains("valid URL", ignoreCase = true) -> getString(R.string.err_bad_url)
                         else -> getString(R.string.err_generic)
                     }
                 }
